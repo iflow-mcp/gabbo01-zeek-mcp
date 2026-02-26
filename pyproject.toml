@@ -1,0 +1,20 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "iflow-mcp_gabbo01-zeek-mcp"
+version = "1.0.0"
+description = "MCP server for Zeek network security analysis"
+readme = "README.md"
+requires-python = ">=3.7"
+dependencies = [
+    "pandas>=1.0",
+    "mcp",
+]
+
+[project.scripts]
+zeek-mcp = "Bridge_Zeek_MCP:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]
